@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-02T01:20+03:00",
+ "generated": "2026-12-03T06:31+03:00",
  "scanned": 112,
  "errors": 0,
  "items": [
-  {
-   "targets": [
-    "Innowwide"
-   ],
-   "label": null,
-   "title": "Yenilikçi KOBİ'ler İçin Avrupa Ortaklığı (Innowwide) 5. Çağrısı Açıldı",
-   "url": "https://tubitak.gov.tr/tr/duyuru/yenilikci-kobiler-icin-avrupa-ortakligi-innowwide-5-cagrisi-acildi",
-   "origin": "duyuru",
-   "dl": "2026-12-01",
-   "kind": "intl",
-   "esign": null,
-   "intl": null,
-   "sentence": "1 Aralık 2026 (14:00, CET)"
-  },
-  {
-   "targets": [],
-   "label": "Eureka çağrısı",
-   "title": "Eureka Network Hafifletme Teknolojileri 2026 Yılı Çağrısı Açıldı",
-   "url": "https://tubitak.gov.tr/tr/duyuru/eureka-network-hafifletme-teknolojileri-2026-yili-cagrisi-acildi",
-   "origin": "duyuru",
-   "dl": "2026-12-02",
-   "kind": "son",
-   "esign": null,
-   "intl": null,
-   "sentence": "Türkiye’den katılımcıların uluslararası başvuru formuyla birlikte TÜBİTAK 1719–Eureka Hafifletme Teknolojileri ulusal çağrısına 2 Aralık 2026 tarihine kadar"
-  },
   {
    "targets": [
     "1507",
@@ -55,7 +29,7 @@
    "dl": "2026-12-08",
    "kind": "son",
    "esign": null,
-   "intl": "2026-12-02",
+   "intl": null,
    "sentence": "8 Aralık 2026 (23:59, TSİ)"
   },
   {
