@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:31+03:00",
+ "generated": "2026-12-04T08:02+03:00",
  "scanned": 112,
  "errors": 0,
  "items": [
@@ -182,6 +182,20 @@
    "esign": null,
    "intl": null,
    "sentence": "Şirket kurulumu ve sözleşme imzalanması için son tarih | 31 Aralık 2026 son başvuru tablosu."
+  },
+  {
+   "targets": [
+    "4008"
+   ],
+   "label": null,
+   "title": "4008-Özel Gereksinimli Bireylere Yönelik Kapsayıcı Toplum Uygulamaları Destekleme Programının 5. Çağrısı Yayınlandı",
+   "url": "https://tubitak.gov.tr/tr/duyuru/4008-ozel-gereksinimli-bireylere-yonelik-kapsayici-toplum-uygulamalari-destekleme-programinin-5-cagrisi-yayinlandi",
+   "origin": "duyuru",
+   "dl": "2027-01-15",
+   "kind": "son",
+   "esign": null,
+   "intl": null,
+   "sentence": "15 Ocak 2027"
   },
   {
    "targets": [],
