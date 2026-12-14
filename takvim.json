@@ -1,8 +1,35 @@
 {
- "generated": "2026-12-13T21:54+03:00",
- "scanned": 114,
+ "generated": "2026-12-14T23:31+03:00",
+ "scanned": 111,
  "errors": 0,
  "items": [
+  {
+   "targets": [],
+   "label": "Ufuk Avrupa ortak çağrısı",
+   "title": "ERA4Health Ortaklığı 2027 Yılı NanoDiagNCD Çağrısı Açıldı",
+   "url": "https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi",
+   "origin": "duyuru",
+   "dl": "2026-12-14",
+   "kind": "son",
+   "esign": null,
+   "intl": "2027-01-19",
+   "sentence": "14 Ara 2026"
+  },
+  {
+   "targets": [
+    "4004",
+    "4005"
+   ],
+   "label": null,
+   "title": "4004 - Doğa Eğitimi ve Bilim Okulları ile 4005 - Yenilikçi Eğitim Uygulamaları Destek Programları Çağrılarının Başvuru Süresi Uzatıldı",
+   "url": "https://tubitak.gov.tr/tr/duyuru/4004-doga-egitimi-ve-bilim-okullari-ile-4005-yenilikci-egitim-uygulamalari-destek-programlari-cagrilarinin-basvuru-suresi-uzatildi",
+   "origin": "duyuru",
+   "dl": "2026-12-14",
+   "kind": "son",
+   "esign": null,
+   "intl": null,
+   "sentence": "14 Ara 2026"
+  },
   {
    "targets": [
     "4004"
@@ -153,20 +180,6 @@
    "esign": null,
    "intl": null,
    "sentence": "Şirket kurulumu ve sözleşme imzalanması için son tarih | 31 Aralık 2026 son başvuru tablosu."
-  },
-  {
-   "targets": [
-    "4008"
-   ],
-   "label": null,
-   "title": "4008-Özel Gereksinimli Bireylere Yönelik Kapsayıcı Toplum Uygulamaları Destekleme Programının 5. Çağrısı Yayınlandı",
-   "url": "https://tubitak.gov.tr/tr/duyuru/4008-ozel-gereksinimli-bireylere-yonelik-kapsayici-toplum-uygulamalari-destekleme-programinin-5-cagrisi-yayinlandi",
-   "origin": "duyuru",
-   "dl": "2027-01-15",
-   "kind": "son",
-   "esign": null,
-   "intl": null,
-   "sentence": "15 Ocak 2027"
   },
   {
    "targets": [],
