@@ -1,20 +1,8 @@
 {
- "generated": "2026-12-17T13:50+03:00",
+ "generated": "2026-12-18T13:24+03:00",
  "scanned": 112,
  "errors": 1,
  "items": [
-  {
-   "targets": [],
-   "label": "Ufuk Avrupa ortak çağrısı",
-   "title": "ERA4Health Ortaklığı 2027 Yılı NanoDiagNCD Çağrısı Açıldı",
-   "url": "https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi",
-   "origin": "duyuru",
-   "dl": "2026-12-17",
-   "kind": "son",
-   "esign": null,
-   "intl": "2027-01-19",
-   "sentence": "17 Aralık 2026 tarihinde saat 14.30’da çevrim içi bilgilendirme etkinliği gerçekleştirilecektir"
-  },
   {
    "targets": [
     "4004",
@@ -137,6 +125,18 @@
    "esign": null,
    "intl": null,
    "sentence": "2027 yılı İlkbahar Dönemi değerlendirmesi için başvurular 22 Ocak 2027 Cuma gününe kadar yapılmalıdır."
+  },
+  {
+   "targets": [],
+   "label": "Ufuk Avrupa ortak çağrısı",
+   "title": "ERA4Health Ortaklığı 2027 Yılı NanoDiagNCD Çağrısı Açıldı",
+   "url": "https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi",
+   "origin": "duyuru",
+   "dl": "2027-01-26",
+   "kind": "son",
+   "esign": null,
+   "intl": "2027-01-19",
+   "sentence": "26 Ocak 2027 (23.59, TSİ)"
   },
   {
    "targets": [],
