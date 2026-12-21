@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:59+03:00",
+ "generated": "2026-12-21T14:36+03:00",
  "scanned": 112,
  "errors": 1,
  "items": [
@@ -85,6 +85,20 @@
    "esign": null,
    "intl": null,
    "sentence": "Şirket kurulumu ve sözleşme imzalanması için son tarih | 31 Aralık 2026 son başvuru tablosu."
+  },
+  {
+   "targets": [
+    "2250"
+   ],
+   "label": null,
+   "title": "2250 - Lisansüstü Bursları Performans Programı",
+   "url": "https://tubitak.gov.tr/tr/burslar/lisansustu/egitim-burs-programlari/2250-lisansustu-burslari-performans-programi",
+   "origin": "program sayfası",
+   "dl": "2027-01-01",
+   "kind": "son",
+   "esign": null,
+   "intl": null,
+   "sentence": "01/01/2027 tarihinden itibaren doktora öğrencileri aylık 13.500 TL'ye kadar, doktora sonrası araştırmacılar aylık 16.500 TL'ye kadar performans bursu alabilecektir."
   },
   {
    "targets": [],
