@@ -1,35 +1,8 @@
 {
- "generated": "2026-12-21T14:36+03:00",
- "scanned": 112,
+ "generated": "2026-12-22T14:05+03:00",
+ "scanned": 114,
  "errors": 1,
  "items": [
-  {
-   "targets": [
-    "4004",
-    "4005"
-   ],
-   "label": null,
-   "title": "4004 - Doğa Eğitimi ve Bilim Okulları ile 4005 - Yenilikçi Eğitim Uygulamaları Destek Programları Çağrılarının Başvuru Süresi Uzatıldı",
-   "url": "https://tubitak.gov.tr/tr/duyuru/4004-doga-egitimi-ve-bilim-okullari-ile-4005-yenilikci-egitim-uygulamalari-destek-programlari-cagrilarinin-basvuru-suresi-uzatildi",
-   "origin": "duyuru",
-   "dl": "2026-12-21",
-   "kind": "son",
-   "esign": null,
-   "intl": null,
-   "sentence": "21 Aralık 2026 (17.30, TSİ)"
-  },
-  {
-   "targets": [],
-   "label": "İkili işbirliği çağrısı",
-   "title": "2508 TÜBİTAK – Slovenya Araştırma ve Yenilik Ajansı (ARIS) İkili İş Birliği Programı 2026 Yılı Çağrısı Açıldı",
-   "url": "https://tubitak.gov.tr/tr/duyuru/2508-tubitak-slovenya-arastirma-ve-yenilik-ajansi-aris-ikili-birligi-programi-2026-yili-cagrisi-acildi",
-   "origin": "duyuru",
-   "dl": "2026-12-21",
-   "kind": "son",
-   "esign": null,
-   "intl": null,
-   "sentence": "21 Aralık 2026 (23:59, TSİ)"
-  },
   {
    "targets": [
     "2244"
@@ -43,6 +16,18 @@
    "esign": null,
    "intl": null,
    "sentence": "22 Aralık 2026"
+  },
+  {
+   "targets": [],
+   "label": "İkili işbirliği çağrısı",
+   "title": "2508 TÜBİTAK – Slovenya Araştırma ve Yenilik Ajansı (ARIS) İkili İş Birliği Programı 2026 Yılı Çağrısı Açıldı",
+   "url": "https://tubitak.gov.tr/tr/duyuru/2508-tubitak-slovenya-arastirma-ve-yenilik-ajansi-aris-ikili-birligi-programi-2026-yili-cagrisi-acildi",
+   "origin": "duyuru",
+   "dl": "2026-12-28",
+   "kind": "son",
+   "esign": null,
+   "intl": null,
+   "sentence": "28 Aralık 2026 (23:59, TSİ)"
   },
   {
    "targets": [
@@ -139,6 +124,18 @@
    "esign": null,
    "intl": null,
    "sentence": "2027 yılı İlkbahar Dönemi değerlendirmesi için başvurular 22 Ocak 2027 Cuma gününe kadar yapılmalıdır."
+  },
+  {
+   "targets": [],
+   "label": "Eureka çağrısı",
+   "title": "EUREKA – CELTIC-NEXT 2027 Bahar Çağrısı Açıldı",
+   "url": "https://tubitak.gov.tr/tr/duyuru/eureka-celtic-next-2027-bahar-cagrisi-acildi",
+   "origin": "duyuru",
+   "dl": "2027-01-25",
+   "kind": "son",
+   "esign": null,
+   "intl": null,
+   "sentence": "Proje fikri sunmak isteyen katılımcıların sunum ve posterlerini 25 Ocak 2027 tarihine kadar"
   },
   {
    "targets": [],
