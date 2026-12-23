@@ -1,22 +1,8 @@
 {
- "generated": "2026-12-22T14:05+03:00",
- "scanned": 114,
+ "generated": "2026-12-23T14:15+03:00",
+ "scanned": 115,
  "errors": 1,
  "items": [
-  {
-   "targets": [
-    "2244"
-   ],
-   "label": null,
-   "title": "2244–Sanayi Doktora Programı 2026 Yılı Çağrısı Açıldı",
-   "url": "https://tubitak.gov.tr/tr/duyuru/2244-sanayi-doktora-programi-2026-yili-cagrisi-acildi-0",
-   "origin": "duyuru",
-   "dl": "2026-12-22",
-   "kind": "son",
-   "esign": null,
-   "intl": null,
-   "sentence": "22 Aralık 2026"
-  },
   {
    "targets": [],
    "label": "İkili işbirliği çağrısı",
@@ -136,6 +122,20 @@
    "esign": null,
    "intl": null,
    "sentence": "Proje fikri sunmak isteyen katılımcıların sunum ve posterlerini 25 Ocak 2027 tarihine kadar"
+  },
+  {
+   "targets": [
+    "2244"
+   ],
+   "label": null,
+   "title": "2244 - Sanayi Doktora Programı",
+   "url": "https://tubitak.gov.tr/tr/burslar/lisansustu/egitim-burs-programlari/2244-sanayi-doktora-programi",
+   "origin": "program sayfası",
+   "dl": "2027-01-25",
+   "kind": "son",
+   "esign": null,
+   "intl": null,
+   "sentence": "2026 | 04.11.2026 | 25.01.2027 son başvuru tablosu."
   },
   {
    "targets": [],
