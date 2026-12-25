@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T14:15+03:00",
+ "generated": "2026-12-25T14:23+03:00",
  "scanned": 115,
  "errors": 1,
  "items": [
@@ -215,6 +215,20 @@
    "esign": null,
    "intl": null,
    "sentence": "22 Şubat 2027"
+  },
+  {
+   "targets": [
+    "1007"
+   ],
+   "label": null,
+   "title": "1007 Programı Görünmezlik Yeteneği (GÖLGE) Projesi Çağrısı Açıldı",
+   "url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-gorunmezlik-yetenegi-golge-projesi-cagrisi-acildi",
+   "origin": "duyuru",
+   "dl": "2027-03-01",
+   "kind": "son",
+   "esign": null,
+   "intl": null,
+   "sentence": "1 Mart 2027"
   },
   {
    "targets": [
