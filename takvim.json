@@ -1,22 +1,8 @@
 {
- "generated": "2026-12-31T14:59+03:00",
+ "generated": "2027-01-01T15:16+03:00",
  "scanned": 114,
  "errors": 1,
  "items": [
-  {
-   "targets": [
-    "2572"
-   ],
-   "label": null,
-   "title": "2572 TÜBİTAK–Ürdün Ulusal Araştırma Geliştirme Merkezi (NCRD) İkili İşbirliği Çağrısı Başvuruya Açıldı",
-   "url": "https://tubitak.gov.tr/tr/duyuru/2572-tubitak-urdun-ulusal-arastirma-gelistirme-merkezi-ncrd-ikili-isbirligi-cagrisi-basvuruya-acildi",
-   "origin": "duyuru",
-   "dl": "2026-12-31",
-   "kind": "son",
-   "esign": null,
-   "intl": null,
-   "sentence": "31 Aralık 2026 (23:59, TSİ)"
-  },
   {
    "targets": [
     "1812"
@@ -25,11 +11,11 @@
    "title": "Türkiye’nin İlk Yatırım Tabanlı Girişimcilik Destek Programı olan BiGG Yatırım Programı’nın 2026-2 Çağrısı Açıldı",
    "url": "https://tubitak.gov.tr/tr/duyuru/turkiyenin-ilk-yatirim-tabanli-girisimcilik-destek-programi-olan-bigg-yatirim-programinin-2026-2-cagrisi-acildi",
    "origin": "duyuru",
-   "dl": "2026-12-31",
+   "dl": "2027-01-01",
    "kind": "son",
    "esign": null,
    "intl": null,
-   "sentence": "Şirket kurulumu ve sözleşme imzalanması için son tarih | 31 Aralık 2026 son başvuru tablosu."
+   "sentence": "Destek başlangıç tarihi | 1 Ocak 2027 son başvuru tablosu."
   },
   {
    "targets": [
@@ -44,6 +30,20 @@
    "esign": null,
    "intl": null,
    "sentence": "01/01/2027 tarihinden itibaren doktora öğrencileri aylık 13.500 TL'ye kadar, doktora sonrası araştırmacılar aylık 16.500 TL'ye kadar performans bursu alabilecektir."
+  },
+  {
+   "targets": [
+    "2572"
+   ],
+   "label": null,
+   "title": "2572 TÜBİTAK–Ürdün Ulusal Araştırma Geliştirme Merkezi (NCRD) İkili İşbirliği Çağrısı Başvuruya Açıldı",
+   "url": "https://tubitak.gov.tr/tr/duyuru/2572-tubitak-urdun-ulusal-arastirma-gelistirme-merkezi-ncrd-ikili-isbirligi-cagrisi-basvuruya-acildi",
+   "origin": "duyuru",
+   "dl": "2027-01-08",
+   "kind": "son",
+   "esign": null,
+   "intl": null,
+   "sentence": "8 Ocak 2027 (23:59, TSİ)"
   },
   {
    "targets": [],
